@@ -1,0 +1,46 @@
+{
+  "liked": [
+    "The Dark Knight"
+  ],
+  "disliked": [
+    "Teenage Mutant Ninja Turtles"
+  ],
+  "watched": [
+    "Batman Begins"
+  ],
+  "watchlist": [
+    "Inception"
+  ],
+  "new_ratings": [
+    {
+      "movie_idx": 96,
+      "liked": 1,
+      "rating": 5.0
+    },
+    {
+      "movie_idx": 119,
+      "liked": 1,
+      "rating": 4.0
+    },
+    {
+      "movie_idx": 499,
+      "liked": 0,
+      "rating": 1.0
+    },
+    {
+      "movie_idx": 96,
+      "liked": 1,
+      "rating": 5.0
+    },
+    {
+      "movie_idx": 65,
+      "liked": 1,
+      "rating": 4.5
+    },
+    {
+      "movie_idx": 1337,
+      "liked": 0,
+      "rating": 1.0
+    }
+  ]
+}

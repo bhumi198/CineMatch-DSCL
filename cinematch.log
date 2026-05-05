@@ -1,0 +1,7 @@
+2026-05-06 00:16:27,098 — INFO — Recommendations for "Batman Begins": ['The Dark Knight', 'Batman', '10th & Wolf', 'Batman v Superman: Dawn of Justice', 'Synecdoche, New York']
+2026-05-06 00:16:27,103 — INFO — Preferences saved: {'liked': ['The Dark Knight'], 'disliked': [], 'watched': [], 'watchlist': []}
+2026-05-06 00:16:27,103 — INFO — Preferences saved: {'liked': ['The Dark Knight'], 'disliked': ['Teenage Mutant Ninja Turtles'], 'watched': [], 'watchlist': []}
+2026-05-06 00:16:27,103 — INFO — Preferences saved: {'liked': ['The Dark Knight'], 'disliked': ['Teenage Mutant Ninja Turtles'], 'watched': ['Batman Begins'], 'watchlist': []}
+2026-05-06 00:16:27,103 — INFO — Preferences saved: {'liked': ['The Dark Knight'], 'disliked': ['Teenage Mutant Ninja Turtles'], 'watched': ['Batman Begins'], 'watchlist': ['Inception']}
+2026-05-06 00:16:27,109 — INFO — Recommendations for "Batman Begins": ['The Dark Knight', 'Batman', '10th & Wolf', 'Batman v Superman: Dawn of Justice', 'The Dark Knight Rises', 'Defendor', 'Rockaway', 'Batman & Robin', 'Batman Returns', 'Synecdoche, New York']
+2026-05-06 00:16:27,929 — INFO — Recommendations for "Inception": ['12 Rounds', 'RED', 'Abduction', 'Timecop', 'Harsh Times', 'Transformers: Revenge of the Fallen', 'Krrish', 'The Animal', 'Copying Beethoven', 'Switchback']

@@ -1,0 +1,34 @@
+{
+  "user_1": {
+    "liked": [
+      "Frozen",
+      "The Princess Bride"
+    ],
+    "disliked": [
+      "Princess Mononoke"
+    ],
+    "watched": [
+      "Shrek"
+    ],
+    "list": [
+      "Mulan"
+    ],
+    "new_ratings": [
+      {
+        "movie_idx": 124,
+        "liked": 1,
+        "rating": 5.0
+      },
+      {
+        "movie_idx": 2247,
+        "liked": 0,
+        "rating": 1.0
+      },
+      {
+        "movie_idx": 2556,
+        "liked": 1,
+        "rating": 5.0
+      }
+    ]
+  }
+}
