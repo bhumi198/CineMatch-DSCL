@@ -1,10 +1,11 @@
-# Environment for the data-science notebooks (model_recommendation_preprocessing.ipynb,
+# Environment for the data-science notebooks (movie_recommendation_preprocessing.ipynb,
 # CineMatch_MoreLikeThis.ipynb) that produced the CineMatch recommender.
 # For running the web app itself, see CineMatch/backend/requirements.txt.
+# Requires Python 3.11 or 3.12 (see README "Prerequisites").
 pandas>=2.2.3,<3.0
-numpy>=1.26.4
-scikit-learn>=1.9.0
-nltk>=3.8.1
+numpy>=1.26.4,<3.0
+scikit-learn>=1.9.0,<2.0
+nltk>=3.8.1,<4.0
 matplotlib>=3.8.0
 seaborn>=0.13.0
 jupyter>=1.0.0
